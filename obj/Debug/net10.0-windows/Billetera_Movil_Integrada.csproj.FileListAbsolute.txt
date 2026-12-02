@@ -1,0 +1,66 @@
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.exe
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.deps.json
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.runtimeconfig.json
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\BilleteraMovil.FormPrincipal.resources
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.GenerateResource.cache
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfoInputs.cache
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfo.cs
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.CoreCompileInputs.cache
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\refint\Billetera_Movil_Integrada.dll
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.genruntimeconfig.cache
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\ref\Billetera_Movil_Integrada.dll
+C:\Users\XD\AppData\Local\Temp\opencode\billetera-cancelacion-build-aislado\Billetera_Movil_Integrada.exe
+C:\Users\XD\AppData\Local\Temp\opencode\billetera-cancelacion-build-aislado\Billetera_Movil_Integrada.deps.json
+C:\Users\XD\AppData\Local\Temp\opencode\billetera-cancelacion-build-aislado\Billetera_Movil_Integrada.runtimeconfig.json
+C:\Users\XD\AppData\Local\Temp\opencode\billetera-cancelacion-build-aislado\Billetera_Movil_Integrada.dll
+C:\Users\XD\AppData\Local\Temp\opencode\billetera-cancelacion-build-aislado\Billetera_Movil_Integrada.pdb
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Assets\logo2.png
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Assets\logo2.png
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Billetera_Movil_Integrada.exe
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Billetera_Movil_Integrada.deps.json
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Billetera_Movil_Integrada.runtimeconfig.json
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Billetera_Movil_Integrada.dll
+C:\Users\XD\AppData\Local\Temp\opencode\dashboard-compilacion\Billetera_Movil_Integrada.pdb
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Assets\logo2.png
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.exe
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.deps.json
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.runtimeconfig.json
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.runtimeconfig.dev.json
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\BilleteraMovil.FormPrincipal.resources
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.GenerateResource.cache
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.GeneratedMSBuildEditorConfig.editorconfig
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfoInputs.cache
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfo.cs
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.CoreCompileInputs.cache
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\refint\Billetera_Movil_Integrada.dll
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.genruntimeconfig.cache
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\ref\Billetera_Movil_Integrada.dll
+D:\Billetera_Movil_Integrada\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billeter.08AFD11D.Up2Date
+C:\Users\XD\Desktop\examen final de estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billeter.08AFD11D.Up2Date
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Assets\logo2.png
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.exe
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.deps.json
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.runtimeconfig.json
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\bin\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\BilleteraMovil.FormPrincipal.resources
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.GenerateResource.cache
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfoInputs.cache
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.AssemblyInfo.cs
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.csproj.CoreCompileInputs.cache
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.dll
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\refint\Billetera_Movil_Integrada.dll
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.pdb
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billetera_Movil_Integrada.genruntimeconfig.cache
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\ref\Billetera_Movil_Integrada.dll
+D:\TAREAS-CODS\Estructura\Billetera_Movil_Integrada\obj\Debug\net10.0-windows\Billeter.08AFD11D.Up2Date

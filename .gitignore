@@ -1,0 +1,5 @@
+bin/
+obj/
+node_modules/
+.vs/
+Billetera_Movil_Integrada.csproj.user
